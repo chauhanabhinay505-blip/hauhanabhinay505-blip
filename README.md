@@ -50,6 +50,19 @@ Netflix Content Analysis Dashboard
 📫 Connect With Me
 
 - GitHub: https://github.com/chauhanabhinay505-blip
+  ---
+
+## 📊 GitHub Statistics
+
+![Abhinay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=chauhanabhinay505-blip&show_icons=true&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chauhanabhinay505-blip&layout=compact&theme=tokyonight)
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=chauhanabhinay505-blip&theme=tokyonight)
 
 ---
 
